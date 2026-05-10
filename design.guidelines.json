@@ -1,0 +1,122 @@
+{
+  "theme": "light",
+  "archetype": "1_organic_and_earthy",
+  "brand_name": "CocoCraft",
+  "colors": {
+    "background": {
+      "default": "bg-stone-50",
+      "surface": "bg-white",
+      "surface_alt": "bg-stone-100"
+    },
+    "text": {
+      "primary": "text-stone-900",
+      "secondary": "text-stone-500",
+      "accent": "text-emerald-800"
+    },
+    "primary": {
+      "default": "bg-emerald-800",
+      "hover": "hover:bg-emerald-900",
+      "text": "text-white"
+    },
+    "secondary": {
+      "default": "bg-amber-900",
+      "hover": "hover:bg-amber-950",
+      "text": "text-white"
+    },
+    "border": {
+      "default": "border-stone-200",
+      "focus": "focus:border-emerald-700 focus:ring-emerald-700/20"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "font-serif",
+      "body": "font-sans",
+      "heading_family": "Cormorant Garamond",
+      "body_family": "Manrope"
+    },
+    "scales": {
+      "h1": "text-5xl md:text-6xl+ font-light tracking-tighter leading-tight",
+      "h2": "text-3xl md:text-4xl font-normal tracking-tight leading-snug",
+      "h3": "text-xl md:text-2xl font-medium tracking-tight",
+      "body": "text-base leading-relaxed text-stone-600",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-emerald-800",
+      "button": "text-sm font-medium tracking-wide"
+    }
+  },
+  "spacing_and_layout": {
+    "general": "Generous spacing. Use p-8, p-12, py-24 to let content breathe. Emphasize negative space.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grid_product": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "hero_overlay": "bg-gradient-to-r from-stone-900/60 to-transparent",
+    "header": "sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-stone-200",
+    "footer": "bg-stone-900 text-stone-300 py-24"
+  },
+  "components": {
+    "buttons": "Rounded-full for a softer organic feel (rounded-full). Padding px-6 py-3 for substantial click targets.",
+    "product_card": "Go cardless or flat with subtle 1px border. Focus heavily on the image. Image wrapper should be overflow-hidden with group-hover:scale-105 on the image.",
+    "inputs": "Shadcn UI standard inputs but customized: bg-stone-50 border-stone-200 focus-visible:ring-emerald-800 rounded-lg.",
+    "badges": "bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-0.5 rounded-full",
+    "surface_glass": "backdrop-blur-xl bg-white/70 border-b border-white/20 shadow-sm"
+  },
+  "motion": {
+    "hover": "transition-all duration-300 ease-in-out",
+    "image_scale": "group-hover:scale-105 transition-transform duration-700 ease-out",
+    "button_lift": "hover:-translate-y-0.5 hover:shadow-md transition-all duration-200"
+  },
+  "images": {
+    "hero": {
+      "url": "https://images.pexels.com/photos/347140/pexels-photo-347140.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A wooden table surface with a vibrant green garden background"
+    },
+    "products": [
+      {
+        "url": "https://images.pexels.com/photos/34876038/pexels-photo-34876038.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "title": "Coconut Shell Bowls Set",
+        "price": 24.99
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1743669768815-7892ba1b3090?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHw0fHxjb2NvbnV0JTIwc2hlbGwlMjBjcmFmdHxlbnwwfHx8fDE3NzY5NDExOTJ8MA&ixlib=rb-4.1.0&q=85",
+        "title": "Carved Owl Decor",
+        "price": 18.50
+      },
+      {
+        "url": "https://images.pexels.com/photos/4704574/pexels-photo-4704574.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "title": "Natural Serving Bowl",
+        "price": 14.00
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1771575520553-a80a2958c60d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxjb2NvbnV0JTIwc2hlbGwlMjBjcmFmdHxlbnwwfHx8fDE3NzY5NDExOTJ8MA&ixlib=rb-4.1.0&q=85",
+        "title": "Monkey Figurine Set",
+        "price": 32.00
+      }
+    ],
+    "categories": [
+      {
+        "url": "https://images.unsplash.com/photo-1601628402957-1e6a77c55927?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwyfHxjb2NvbnV0JTIwYm93bHxlbnwwfHx8fDE3NzY5NDEyMDh8MA&ixlib=rb-4.1.0&q=85",
+        "name": "Kitchenware"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1743669768648-0c810958fc84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwzfHxjb2NvbnV0JTIwc2hlbGwlMjBjcmFmdHxlbnwwfHx8fDE3NzY5NDExOTJ8MA&ixlib=rb-4.1.0&q=85",
+        "name": "Home Decor"
+      }
+    ],
+    "texture": {
+      "url": "https://images.pexels.com/photos/3986709/pexels-photo-3986709.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Coconut texture background"
+    }
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Include lucide-react for icons.",
+    "CRITICAL: Use lucide-react icons for the Cart and User.",
+    "Use Manrope for sans body and Cormorant Garamond for serif headings. Ensure these are imported from Google Fonts in index.html or index.css.",
+    "Implement pure HTML/Tailwind for the landing page layouts (Hero, Bento Grid Categories) rather than rigid Shadcn Cards. Use Shadcn strictly for Forms, Dialogs, Selects, and generic Inputs.",
+    "The header must be sticky, with glassmorphism backdrop-blur-md, logo on left, nav centered, cart/checkout on right. Ensure nav items are visible on desktop (no hamburger on desktop).",
+    "In product cards, the image must fill the upper section. Use group-hover:scale-105 on the image for an elegant zoom effect.",
+    "Cart state can be managed via Context or localStorage. Checkout form must format data nicely to send to WhatsApp API (https://wa.me/number?text=...).",
+    "All interactive elements (buttons, links, inputs) MUST have data-testid attributes for testing (e.g., data-testid='add-to-cart-button').",
+    "Do NOT use 'Inter' for headings. Stick to the provided typography scales.",
+    "Ensure the hero section uses the provided hero image with the gradient overlay from left-to-right (from-stone-900/60) to keep the text readable while exposing the beautiful wooden table on the right."
+  ]
+}

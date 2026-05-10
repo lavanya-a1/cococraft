@@ -1,0 +1,30 @@
+.App {
+    min-height: 100vh;
+}
+
+/* Smooth image hover */
+.product-image-wrap {
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background: #f5f5f4; /* stone-100 */
+}
+
+.product-image-wrap img {
+    transition: transform 700ms ease-out;
+}
+
+.product-image-wrap:hover img {
+    transform: scale(1.05);
+}
+
+/* Hero gradient overlay */
+.hero-overlay {
+    background: linear-gradient(90deg, rgba(28,25,23,0.70) 0%, rgba(28,25,23,0.30) 50%, rgba(28,25,23,0) 100%);
+}
+
+/* Scrollbar softening */
+html { scroll-behavior: smooth; }
+
+section[id] {
+    scroll-margin-top: 96px;
+}
